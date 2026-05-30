@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunday School Parent Note - May 31, 2026</title>
+    <!-- html2pdf library for PDF generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        /* Mobile-first, clean aesthetic CSS */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5; 
+            color: #2c3e50;
+            line-height: 1.6;
+            margin: 0;
+            padding: 15px;
+        }
+        .wrapper {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        /* Download Button */
+        .top-bar {
+            margin-bottom: 20px;
+        }
+        .download-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            background-color: #1e3799; /* Royal Blue */
+            color: #ffffff;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: background-color 0.2s;
+        }
+        .download-btn:hover {
+            background-color: #0c2461;
+        }
+        .download-icon {
+            font-size: 1.2em;
+            margin-right: 8px;
+        }
+        /* Main Content Container */
+        .content-container {
+            background-color: #ffffff;
+            padding: 30px 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        h1, h2, h3 {
+            color: #1e3799;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+        .header-title {
+            text-align: center;
+            margin-top: 0;
+            font-size: 1.5rem;
+            color: #1e3799;
+        }
+        .date {
+            text-align: center;
+            font-weight: bold;
+            color: #7f8c8d;
+            margin-bottom: 25px;
+        }
+        .hero-image {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 15px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        ul li {
+            margin-bottom: 12px;
+            padding-left: 5px;
+        }
+        .recap-box {
+            background-color: #f8f9fa;
+            border: 1px solid #dcdde1;
+            border-top: 4px solid #1e3799;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+            font-size: 0.95em;
+        }
+        .recap-box h3 {
+            margin-top: 0;
+            font-size: 1.2em;
+            color: #2c3e50;
+        }
+        .recap-box ul li {
+            border-bottom: 1px solid #f1f2f6;
+            padding-bottom: 8px;
+        }
+        .recap-box ul li:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .memory-verse {
+            background-color: #fff9e6; /* Soft gold background */
+            padding: 15px;
+            border-left: 4px solid #f39c12; /* Gold border */
+            border-radius: 4px;
+            margin: 15px 0;
+            font-style: italic;
+            font-size: 1.05em;
+        }
+        .contact-info a {
+            color: #1e3799;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        hr {
+            border: 0;
+            border-top: 1px solid #dcdde1;
+            margin: 25px 0;
+        }
+        .sign-off {
+            text-align: center;
+            margin-top: 30px;
+        }
+        .next-week-box {
+            text-align: center;
+            background-color: #e8f6f3;
+            border: 2px dashed #1abc9c;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 25px;
+        }
+        .next-week-box h3 {
+            color: #16a085;
+            margin-top: 0;
+            margin-bottom: 5px;
+        }
+        .scripture-footer {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #fdfdfd;
+            border-radius: 8px;
+            border-left: 3px solid #bdc3c7;
+            font-size: 0.9em;
+            color: #555;
+        }
+        .scripture-footer p {
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        .scripture-footer p:last-child {
+            margin-bottom: 0;
+        }
+        .scripture-ref {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <!-- Download Button Container -->
+    <div class="top-bar">
+        <button class="download-btn" onclick="generatePDF()">
+            <span class="download-icon">📥</span> Download Parent Note
+        </button>
+    </div>
+
+    <!-- The Note Content to be converted to PDF -->
+    <div id="note-content" class="content-container">
+        <h2 class="header-title">🌟 SUNDAY SCHOOL PARENT NOTE 🌟</h2>
+        <p class="date">May 31st, 2026</p>
+
+        <p>💌 <strong>Dear Parents and Guardians,</strong></p>
+        <p>Grace and peace! Today we concluded our incredible journey through the "I AM" statements of Jesus in the Gospel of John. What a joy it has been to consider these deep theological truths!</p>
+
+        <!-- Series Recap -->
+        <div class="recap-box">
+            <h3>📚 The “I AM” Statements</h3>
+            <ul>
+                <li>🍞 <strong>I am the Bread of Life</strong> — Jesus satisfies our hungry hearts. <em>(John 6:35)</em></li>
+                <li>💡 <strong>I am the Light of the World</strong> — Jesus shows us God’s truth and chases away darkness. <em>(John 8:12)</em></li>
+                <li>🚪 <strong>I am the Door of the Sheep</strong> — Jesus keeps us safe and brings us into God’s family. <em>(John 10:9)</em></li>
+                <li>🐑 <strong>I am the Good Shepherd</strong> — Jesus knows us, leads us, and gave His life for us. <em>(John 10:11)</em></li>
+                <li>🌿 <strong>I am the Resurrection and the Life</strong> — Jesus has power over death and gives eternal life. <em>(John 11:25–26)</em></li>
+                <li>🛤️ <strong>I am the Way, the Truth, and the Life</strong> — Jesus is the only way to God. <em>(John 14:6)</em></li>
+                <li>🍇 <strong>I am the True Vine</strong> — Jesus helps us grow and bear good fruit. <em>(John 15:5)</em></li>
+            </ul>
+        </div>
+
+        <hr>
+
+        <h3>✝️ Today’s Lesson: Jesus the Great I AM</h3>
+        <!-- Dynamic Image Loading with updated URL -->
+        <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/0*UGQBp2DkWsXA-gYs.jpg" alt="Jesus the Great I AM" class="hero-image" crossorigin="anonymous">
+
+        <p>All seven sayings point to one glorious reality: Jesus is God who came to save us from our sins. We cannot save ourselves — but Jesus lived perfectly, died on the cross, and rose again. When we believe in Him, we are forgiven and receive eternal life!</p>
+
+        <h3>🌿 What We Learned</h3>
+        <ul>
+            <li>• Jesus is fully <strong>GOD</strong> who came to save us.</li>
+            <li>• We can't save ourselves—only Jesus can.</li>
+            <li>• When we trust Jesus, He forgives our sins and gives us eternal life!</li>
+        </ul>
+
+        <h3>📜 Memory Verse</h3>
+        <div class="memory-verse">
+            "Jesus said, 'I am the way, the truth, and the life. No one comes to God except through Me.'"<br>
+            <strong>— John 14:6</strong>
+        </div>
+
+        <hr>
+
+        <h3>💬 Ask Your Child</h3>
+        <ul>
+            <li>🔹 "Can you name one of the things Jesus said He is?" <em>(Bread, Light, Door, Shepherd, Resurrection, Way, Vine)</em></li>
+            <li>🔹 "Why did Jesus come to earth?" <em>(To save us!)</em></li>
+            <li>🔹 "What do we do to receive eternal life?" <em>(Trust Jesus!)</em></li>
+        </ul>
+
+        <h3>🏠 Family Worship</h3>
+        <p>Read <strong>John 14:6</strong> together and pray:</p>
+        <p><em>“Dear Jesus, thank You for being everything we need. Help our family trust You, follow You, and love You every day. Amen.”</em></p>
+
+        <hr>
+
+        <h3>📞 Contact Information</h3>
+        <p>✉️ <strong>Teacher's Email:</strong> <a href="mailto:lewismgichuki@gmail.com">lewismgichuki@gmail.com</a></p>
+        
+        <!-- Next Week Teaser -->
+        <div class="next-week-box">
+            <h3>✨ Next Week ✨</h3>
+            <p>We begin a brand new series:<br><strong>Flipping to Philippians: Finding Forever Joy in Jesus.</strong></p>
+        </div>
+
+        <div class="sign-off">
+            <p>With deep gratitude,</p>
+            <p><strong>Teachers Esther & Lewis</strong><br>Uzima Class</p>
+        </div>
+
+        <!-- Scripture Footer -->
+        <div class="scripture-footer">
+            <p><span class="scripture-ref">1 John 5:11-12</span><br>
+            And this is the testimony: God has given us eternal life, and this life is in his Son. Whoever has the Son has life; whoever does not have the Son of God does not have life.</p>
+            
+            <p><span class="scripture-ref">Acts 4:12</span><br>
+            Salvation is found in no one else, for there is no other name under heaven given to mankind by which we must be saved.</p>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    function generatePDF() {
+        const element = document.getElementById('note-content');
+        
+        // Configuration for the PDF generator
+        const opt = {
+            margin:       0.3, 
+            filename:     'Uzima_Parent_Note_May_31.pdf',
+            image:        { type: 'jpeg', quality: 0.98 },
+            html2canvas:  { scale: 2, useCORS: true }, // Crucial for external image rendering
+            jsPDF:        { unit: 'in', format: 'letter', orientation: 'portrait' }
+        };
+
+        // Generate and trigger download
+        html2pdf().set(opt).from(element).save();
+    }
+</script>
+
+</body>
+</html>
